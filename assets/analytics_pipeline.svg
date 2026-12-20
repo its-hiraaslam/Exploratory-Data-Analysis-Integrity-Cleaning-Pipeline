@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E293B"/><stop offset="1" stop-color="#7B1FA2"/></linearGradient><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 z" fill="#64748B"/></marker><marker id="at" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 z" fill="#7B1FA2"/></marker></defs>
+<rect width="1000" height="250" rx="14" fill="#FFFFFF"/>
+<text x="8" y="24" font-size="16" fill="#1E293B" font-weight="bold" text-anchor="start" >5-Stage Analytics Pipeline: raw data to insights</text>
+<line x1="8" y1="34" x2="992" y2="34" stroke="#9C27B0" stroke-width="2"/>
+<rect x="8" y="62" width="176" height="118" rx="12" fill="#2E1065"/>
+<circle cx="32" cy="86" r="13" fill="#FBBF24"/><text x="32" y="91.5" font-size="14" fill="#1E293B" font-weight="bold" text-anchor="middle" >1</text>
+<text x="24" y="118" font-size="13.5" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Load &amp; Validate</text>
+<text x="24" y="136" font-size="13.5" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Data</text>
+<text x="24" y="160" font-size="11.2" fill="#E9D5FF" font-weight="bold" text-anchor="start" >(Pandas)</text>
+<text x="96.0" y="204" font-size="11.5" fill="#64748B" font-weight="normal" text-anchor="middle" >5,000 orders, 0 missing, 0</text>
+<text x="96.0" y="219" font-size="11.5" fill="#64748B" font-weight="normal" text-anchor="middle" >duplicates</text>
+<line x1="186" y1="121" x2="209" y2="121" stroke="#9C27B0" stroke-width="1.8" marker-end="url(#at)"/>
+<rect x="210" y="62" width="176" height="118" rx="12" fill="#7B1FA2"/>
+<circle cx="234" cy="86" r="13" fill="#FBBF24"/><text x="234" y="91.5" font-size="14" fill="#1E293B" font-weight="bold" text-anchor="middle" >2</text>
+<text x="226" y="118" font-size="13.5" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Clean &amp;</text>
+<text x="226" y="136" font-size="13.5" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Prepare</text>
+<text x="226" y="160" font-size="11.2" fill="#E9D5FF" font-weight="bold" text-anchor="start" >(Pandas)</text>
+<text x="298.0" y="204" font-size="11.5" fill="#64748B" font-weight="normal" text-anchor="middle" >dates converted, outliers</text>
+<text x="298.0" y="219" font-size="11.5" fill="#64748B" font-weight="normal" text-anchor="middle" >filtered</text>
+<line x1="388" y1="121" x2="411" y2="121" stroke="#9C27B0" stroke-width="1.8" marker-end="url(#at)"/>
+<rect x="412" y="62" width="176" height="118" rx="12" fill="#2E1065"/>
+<circle cx="436" cy="86" r="13" fill="#FBBF24"/><text x="436" y="91.5" font-size="14" fill="#1E293B" font-weight="bold" text-anchor="middle" >3</text>
+<text x="428" y="118" font-size="13.5" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Explore</text>
+<text x="428" y="136" font-size="13.5" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Distributions</text>
+<text x="428" y="160" font-size="10.2" fill="#E9D5FF" font-weight="bold" text-anchor="start" >(Seaborn, Matplotlib)</text>
+<text x="500.0" y="204" font-size="11.5" fill="#64748B" font-weight="normal" text-anchor="middle" >histograms + boxplots</text>
+<line x1="590" y1="121" x2="613" y2="121" stroke="#9C27B0" stroke-width="1.8" marker-end="url(#at)"/>
+<rect x="614" y="62" width="176" height="118" rx="12" fill="#7B1FA2"/>
+<circle cx="638" cy="86" r="13" fill="#FBBF24"/><text x="638" y="91.5" font-size="14" fill="#1E293B" font-weight="bold" text-anchor="middle" >4</text>
+<text x="630" y="118" font-size="13.5" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Analyse Revenue</text>
+<text x="630" y="136" font-size="13.5" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Drivers</text>
+<text x="630" y="160" font-size="10.2" fill="#E9D5FF" font-weight="bold" text-anchor="start" >(Pandas, Seaborn)</text>
+<text x="702.0" y="204" font-size="11.5" fill="#64748B" font-weight="normal" text-anchor="middle" >category, region, month,</text>
+<text x="702.0" y="219" font-size="11.5" fill="#64748B" font-weight="normal" text-anchor="middle" >payment</text>
+<line x1="792" y1="121" x2="815" y2="121" stroke="#9C27B0" stroke-width="1.8" marker-end="url(#at)"/>
+<rect x="816" y="62" width="176" height="118" rx="12" fill="#2E1065"/>
+<circle cx="840" cy="86" r="13" fill="#FBBF24"/><text x="840" y="91.5" font-size="14" fill="#1E293B" font-weight="bold" text-anchor="middle" >5</text>
+<text x="832" y="118" font-size="13.5" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Dashboard &amp;</text>
+<text x="832" y="136" font-size="13.5" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Insights</text>
+<text x="832" y="160" font-size="11.2" fill="#E9D5FF" font-weight="bold" text-anchor="start" >(Plotly)</text>
+<text x="904.0" y="204" font-size="11.5" fill="#64748B" font-weight="normal" text-anchor="middle" >$5.11M, Electronics leads</text>
+</svg>

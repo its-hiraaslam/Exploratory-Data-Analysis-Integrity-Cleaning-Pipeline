@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="326" viewBox="0 0 1000 326" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E293B"/><stop offset="1" stop-color="#7B1FA2"/></linearGradient><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 z" fill="#64748B"/></marker><marker id="at" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 z" fill="#7B1FA2"/></marker></defs>
+<rect width="1000" height="326" rx="14" fill="#FFFFFF"/>
+<rect x="8" y="8" width="312" height="310" rx="14" fill="#F8F5FB" stroke="#E9E4EF" stroke-width="1.5"/>
+<path d="M8,70 L8,22 Q8,8 22,8 L306,8 Q320,8 320,22 L320,70 Z" fill="#2E1065"/>
+<circle cx="38" cy="39" r="14" fill="#FBBF24"/><text x="38" y="44.5" font-size="15" fill="#1E293B" font-weight="bold" text-anchor="middle" >1</text>
+<text x="62" y="36" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Business Problem</text>
+<text x="62" y="55" font-size="11.5" fill="#E9D5FF" font-weight="normal" text-anchor="start" >What was the problem?</text>
+<text x="26" y="94" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >An e-commerce business has 5,000 raw</text>
+<text x="26" y="111" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >orders. Before trusting the numbers, it</text>
+<text x="26" y="128" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >needs to know whether the data is clean,</text>
+<text x="26" y="145" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >and which product categories, regions,</text>
+<text x="26" y="162" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >months and payment methods bring in the</text>
+<text x="26" y="179" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >revenue.</text>
+<rect x="340" y="8" width="312" height="310" rx="14" fill="#F8F5FB" stroke="#E9E4EF" stroke-width="1.5"/>
+<path d="M340,70 L340,22 Q340,8 354,8 L638,8 Q652,8 652,22 L652,70 Z" fill="#2E1065"/>
+<circle cx="370" cy="39" r="14" fill="#FBBF24"/><text x="370" y="44.5" font-size="15" fill="#1E293B" font-weight="bold" text-anchor="middle" >2</text>
+<text x="394" y="36" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Analytical Approach</text>
+<text x="394" y="55" font-size="11.5" fill="#E9D5FF" font-weight="normal" text-anchor="start" >How was it solved?</text>
+<text x="358" y="94" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >Checked the data for missing values and</text>
+<text x="358" y="111" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >duplicates, converted the order dates,</text>
+<text x="358" y="128" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >and used the IQR rule to find unusually</text>
+<text x="358" y="145" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >large orders.</text>
+<text x="358" y="179" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >Studied how every numeric column is</text>
+<text x="358" y="196" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >distributed, then added up revenue by</text>
+<text x="358" y="213" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >category, region, month and payment</text>
+<text x="358" y="230" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >method, and built an interactive</text>
+<text x="358" y="247" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >dashboard.</text>
+<rect x="672" y="8" width="312" height="310" rx="14" fill="#F8F5FB" stroke="#E9E4EF" stroke-width="1.5"/>
+<path d="M672,70 L672,22 Q672,8 686,8 L970,8 Q984,8 984,22 L984,70 Z" fill="#2E1065"/>
+<circle cx="702" cy="39" r="14" fill="#FBBF24"/><text x="702" y="44.5" font-size="15" fill="#1E293B" font-weight="bold" text-anchor="middle" >3</text>
+<text x="726" y="36" font-size="13.2" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Key Results &amp; Business Impact</text>
+<text x="726" y="55" font-size="11.5" fill="#E9D5FF" font-weight="normal" text-anchor="start" >What was the outcome?</text>
+<text x="690" y="94" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >The data is clean: 0 missing values, 0</text>
+<text x="690" y="111" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >duplicates. Only revenue has outliers (67</text>
+<text x="690" y="128" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >large but valid orders, kept in the</text>
+<text x="690" y="145" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >totals).</text>
+<text x="690" y="179" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >Total revenue is $5.11M. Electronics</text>
+<text x="690" y="196" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >leads with $1.83M and May is the</text>
+<text x="690" y="213" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >strongest month.</text>
+<text x="690" y="247" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >Actions: prioritise Electronics, review</text>
+<text x="690" y="264" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >Beauty offers, and plan campaigns for</text>
+<text x="690" y="281" font-size="12.5" fill="#1E293B" font-weight="normal" text-anchor="start" >weaker months.</text>
+</svg>

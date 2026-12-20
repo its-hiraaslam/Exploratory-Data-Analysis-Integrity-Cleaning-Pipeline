@@ -1,0 +1,9 @@
+# Libraries imported or installed in task2-eda.ipynb
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+nbformat
+# To open and run the notebook
+notebook

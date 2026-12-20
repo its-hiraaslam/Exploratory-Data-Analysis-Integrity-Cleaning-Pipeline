@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E293B"/><stop offset="1" stop-color="#7B1FA2"/></linearGradient><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 z" fill="#64748B"/></marker><marker id="at" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 z" fill="#7B1FA2"/></marker></defs>
+<rect width="1000" height="470" rx="14" fill="#FFFFFF"/>
+<text x="8" y="24" font-size="16" fill="#1E293B" font-weight="bold" text-anchor="start" >Data Cleaning &amp; Integrity Workflow</text>
+<line x1="8" y1="34" x2="992" y2="34" stroke="#9C27B0" stroke-width="2"/>
+<rect x="8" y="70" width="170" height="78" rx="10" fill="#2E1065" stroke="#2E1065" stroke-width="1.8"/>
+<text x="93.0" y="105.0" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Load Raw Dataset</text>
+<text x="93.0" y="121.0" font-size="12" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >(Pandas)</text>
+<rect x="262" y="70" width="170" height="78" rx="10" fill="#F8F5FB" stroke="#2E1065" stroke-width="1.8"/>
+<text x="347.0" y="105.0" font-size="11.5" fill="#1E293B" font-weight="bold" text-anchor="middle" >Data Quality Checks</text>
+<text x="347.0" y="121.0" font-size="11.5" fill="#1E293B" font-weight="normal" text-anchor="middle" >missing, duplicates (Pandas)</text>
+<line x1="178" y1="109.0" x2="261" y2="109.0" stroke="#5B6B6E" stroke-width="1.8" marker-end="url(#a)"/>
+<polygon points="601,51.0 677,109.0 601,167.0 525,109.0" fill="#FFFFFF" stroke="#7B1FA2" stroke-width="2.2"/>
+<text x="601" y="107.0" font-size="11.5" fill="#1E293B" font-weight="bold" text-anchor="middle" >Missing values or</text>
+<text x="601" y="123.0" font-size="11.5" fill="#1E293B" font-weight="bold" text-anchor="middle" >duplicates found?</text>
+<line x1="432" y1="109.0" x2="524" y2="109.0" stroke="#5B6B6E" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="536" y="202" width="130" height="52" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="601.0" y="224.0" font-size="10.5" fill="#64748B" font-weight="bold" text-anchor="middle" >Impute / remove</text>
+<text x="601.0" y="240.0" font-size="10.5" fill="#64748B" font-weight="normal" text-anchor="middle" >rule ready (not needed)</text>
+<line x1="601" y1="167.0" x2="601" y2="200" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="609" y="187.0" font-size="11" fill="#64748B" font-weight="bold" text-anchor="start" >Yes</text>
+<text x="689" y="101.0" font-size="11" fill="#7B1FA2" font-weight="bold" text-anchor="start" >No: 0 found</text>
+<rect x="770" y="70" width="170" height="78" rx="10" fill="#F8F5FB" stroke="#2E1065" stroke-width="1.8"/>
+<text x="855.0" y="105.0" font-size="11.5" fill="#1E293B" font-weight="bold" text-anchor="middle" >Prepare Dates</text>
+<text x="855.0" y="121.0" font-size="11.5" fill="#1E293B" font-weight="normal" text-anchor="middle" >year + month (Pandas)</text>
+<line x1="677" y1="109.0" x2="769" y2="109.0" stroke="#9C27B0" stroke-width="1.8" marker-end="url(#at)"/>
+<path d="M855.0,148 L855.0,204 L93.0,204 L93.0,299" fill="none" stroke="#64748B" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="8" y="300" width="170" height="78" rx="10" fill="#F8F5FB" stroke="#2E1065" stroke-width="1.8"/>
+<text x="93.0" y="335.0" font-size="11.5" fill="#1E293B" font-weight="bold" text-anchor="middle" >Outlier Detection</text>
+<text x="93.0" y="351.0" font-size="11.5" fill="#1E293B" font-weight="normal" text-anchor="middle" >IQR rule (Pandas)</text>
+<line x1="178" y1="339.0" x2="270" y2="339.0" stroke="#5B6B6E" stroke-width="1.8" marker-end="url(#a)"/>
+<polygon points="347,281.0 423,339.0 347,397.0 271,339.0" fill="#FFFFFF" stroke="#7B1FA2" stroke-width="2.2"/>
+<text x="347" y="337.0" font-size="11.5" fill="#1E293B" font-weight="bold" text-anchor="middle" >Value outside</text>
+<text x="347" y="353.0" font-size="11.5" fill="#1E293B" font-weight="bold" text-anchor="middle" >IQR bounds?</text>
+<rect x="516" y="300" width="170" height="78" rx="10" fill="#FBBF24" stroke="#FBBF24" stroke-width="1.8"/>
+<text x="601.0" y="335.0" font-size="11.5" fill="#1E293B" font-weight="bold" text-anchor="middle" >Filter Outliers</text>
+<text x="601.0" y="351.0" font-size="11.5" fill="#1E293B" font-weight="normal" text-anchor="middle" >67 revenue orders (Pandas)</text>
+<line x1="423" y1="339.0" x2="515" y2="339.0" stroke="#9C27B0" stroke-width="1.8" marker-end="url(#at)"/>
+<text x="429" y="331.0" font-size="11" fill="#7B1FA2" font-weight="bold" text-anchor="start" >Yes</text>
+<text x="347" y="419.0" font-size="10.5" fill="#64748B" font-weight="normal" text-anchor="middle" >No: other 5 columns keep all rows</text>
+<line x1="347" y1="397.0" x2="347" y2="405.0" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="770" y="300" width="170" height="78" rx="10" fill="#2E1065" stroke="#2E1065" stroke-width="1.8"/>
+<text x="855.0" y="335.0" font-size="11" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Clean Dataset</text>
+<text x="855.0" y="351.0" font-size="11" fill="#FFFFFF" font-weight="normal" text-anchor="middle" >4,933 rows + all 5,000 for totals</text>
+<line x1="686" y1="339.0" x2="769" y2="339.0" stroke="#9C27B0" stroke-width="1.8" marker-end="url(#at)"/>
+<text x="8" y="458" font-size="11.5" fill="#64748B" font-weight="normal" text-anchor="start" >Every check is read from the notebook output; only revenue needed outlier filtering.</text>
+</svg>

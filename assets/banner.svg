@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E293B"/><stop offset="1" stop-color="#7B1FA2"/></linearGradient><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 z" fill="#64748B"/></marker><marker id="at" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 z" fill="#7B1FA2"/></marker></defs>
+<rect width="1000" height="300" rx="14" fill="#FFFFFF"/>
+<rect width="1000" height="300" rx="14" fill="url(#g)"/>
+<text x="36" y="62" font-size="27" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Exploratory Data Analysis &amp;</text>
+<text x="36" y="95" font-size="27" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Integrity Cleaning Pipeline</text>
+<rect x="36" y="107" width="56" height="3.5" rx="1.75" fill="#FBBF24"/>
+<text x="36" y="135" font-size="13" fill="#E9D5FF" font-weight="normal" text-anchor="start" >Data quality checks, outlier handling and revenue insights on 5,000 e-commerce orders</text>
+<text x="36" y="159" font-size="13" fill="#FBBF24" font-weight="bold" text-anchor="start" >Hira Aslam  |  github.com/its-hiraaslam</text>
+<text x="36" y="190" font-size="10" fill="#94A3B8" font-weight="bold" text-anchor="start" letter-spacing="1.2">ANALYTICAL METHODS</text>
+<rect x="36.0" y="198" width="130.7" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.5"/>
+<text x="101.36" y="215.5" font-size="11.5" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Integrity Checks</text>
+<rect x="174.7" y="198" width="104.0" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.5"/>
+<text x="226.74" y="215.5" font-size="11.5" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >IQR Outliers</text>
+<rect x="286.8" y="198" width="110.7" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.5"/>
+<text x="342.115" y="215.5" font-size="11.5" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Distributions</text>
+<rect x="405.5" y="198" width="130.7" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.5"/>
+<text x="470.83" y="215.5" font-size="11.5" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Revenue Analysis</text>
+<text x="36" y="246" font-size="10" fill="#94A3B8" font-weight="bold" text-anchor="start" letter-spacing="1.2">TECH STACK &amp; LIBRARIES</text>
+<rect x="36.0" y="254" width="64.0" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.5"/>
+<text x="68.00999999999999" y="271.5" font-size="11.5" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Python</text>
+<rect x="108.0" y="254" width="64.0" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.5"/>
+<text x="140.03" y="271.5" font-size="11.5" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Pandas</text>
+<rect x="180.0" y="254" width="90.7" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.5"/>
+<text x="225.39" y="271.5" font-size="11.5" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Matplotlib</text>
+<rect x="278.7" y="254" width="70.7" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.5"/>
+<text x="314.08500000000004" y="271.5" font-size="11.5" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Seaborn</text>
+<rect x="357.4" y="254" width="64.0" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.5"/>
+<text x="389.44" y="271.5" font-size="11.5" fill="#FFFFFF" font-weight="bold" text-anchor="middle" >Plotly</text>
+<rect x="664" y="26" width="300" height="248" rx="14" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.35"/>
+<text x="684" y="58" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Results at a Glance</text>
+<rect x="684" y="67" width="40" height="3" rx="1.5" fill="#FBBF24"/>
+<text x="684" y="104" font-size="11" fill="#94A3B8" font-weight="normal" text-anchor="start" >Orders analysed</text>
+<text x="684" y="130" font-size="22" fill="#FBBF24" font-weight="bold" text-anchor="start" >5,000</text>
+<text x="684" y="148" font-size="10.5" fill="#E9D5FF" font-weight="normal" text-anchor="start" >12 columns</text>
+<text x="822" y="104" font-size="11" fill="#94A3B8" font-weight="normal" text-anchor="start" >Missing | Duplicates</text>
+<text x="822" y="130" font-size="22" fill="#FBBF24" font-weight="bold" text-anchor="start" >0 | 0</text>
+<text x="822" y="148" font-size="10.5" fill="#E9D5FF" font-weight="normal" text-anchor="start" >data is clean</text>
+<text x="684" y="178" font-size="11" fill="#94A3B8" font-weight="normal" text-anchor="start" >Revenue outliers</text>
+<text x="684" y="204" font-size="22" fill="#FBBF24" font-weight="bold" text-anchor="start" >67</text>
+<text x="684" y="222" font-size="10.5" fill="#E9D5FF" font-weight="normal" text-anchor="start" >4,933 rows after filter</text>
+<text x="822" y="178" font-size="11" fill="#94A3B8" font-weight="normal" text-anchor="start" >Total revenue</text>
+<text x="822" y="204" font-size="22" fill="#FBBF24" font-weight="bold" text-anchor="start" >$5.11M</text>
+<text x="822" y="222" font-size="10.5" fill="#E9D5FF" font-weight="normal" text-anchor="start" >avg order $1,022</text>
+<line x1="684" y1="240" x2="944" y2="240" stroke="#FFFFFF" stroke-opacity="0.25"/>
+<text x="684" y="260" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="start" >Top category: Electronics ($1.83M)</text>
+</svg>
